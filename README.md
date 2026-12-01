@@ -8,8 +8,8 @@
 - [01 — Кіру (Login)](docs/ui/screens/01-login.png)
 - [02 — Басты бет (Home)](docs/ui/screens/02-home.png)
 - [03 — Өлшемдер тізімі (List)](docs/ui/screens/03-list.png)
-- [04 — Өлшем қосу формасы (Form)](docs/ui/screens/04-form.png)
-- [05 — Қате хабарламалары (Form Error)](docs/ui/screens/05-form-error.png)
+- [04 — Болжам сұрау формасы (Forecast Form)](docs/ui/screens/04-form.png)
+- [05 — Қате хабарламалары және alt [деректер жоқ] (Form Error)](docs/ui/screens/05-form-error.png)
 - [06 — Болжам және қауіп деңгейі (Forecast)](docs/ui/screens/06-forecast.png)
 - [07 — Денсаулық профилі (Profile)](docs/ui/screens/07-profile.png)
 
@@ -28,10 +28,11 @@
 | 01 — Кіру | Жүйеге кіру | `users` | `email` |
 | 02 — Басты бет | 1, 8 | `districts`, `measurements` | `name`, `aqi`, `pm25` |
 | 03 — Өлшемдер тізімі | 5 | `measurements`, `districts` | `district_id`, `measured_at`, `pm25`, `aqi` |
-| 04 — Өлшем қосу формасы | 6 | `measurements` | `district_id`, `measured_at`, `pm25`, `aqi` |
-| 05 — Қате хабарламалары | 6 | `measurements` | `pm25` (бос өріс), `aqi` (қате формат) |
-| 06 — Болжам және қауіп | 2, 3 | `forecasts`, `districts` | `district_id`, `forecast_date`, `predicted_pm25`, `risk_level` |
-| 07 — Денсаулық профилі | 4 | `users`, `health_profiles` | `user_id`, `condition_type`, `recommendations` |
+| 04 — Болжам сұрау формасы | 3, 6 | `forecasts`, `districts`, `ml_models` | `district_id`, `forecast_time`, `model_id` |
+| 05 — Қате хабарламалары (`alt [деректер жоқ]`) | 3, 6 | `measurements`, `forecasts` | `district_id` (деректер жоқ), `forecast_time` (бос өріс) |
+| 06 — Болжам және қауіп | 2, 3 | `forecasts`, `districts` | `district_id`, `forecast_time`, `pm25_value`, `risk_level` |
+| 07 — Денсаулық профилі | 4 | `users`, `health_conditions`, `user_health_conditions` | `user_id`, `condition_id`, `name` |
+
 ## Құжаттама
 - [Activity: ауа сапасының болжамын көру](docs/analysis/activity-view-air-forecast.png)
 - [Sequence: ауа сапасының болжамын көру](docs/analysis/sequence-view-air-forecast.png)

@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="wwByc3Wk36m5RkhzWz6c">
+    <mxGraphModel dx="1414" dy="784" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="560" width="480" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=15;align=left;spacingLeft=20;" value="Ауа сапасына болжам сұрау — Қателер" vertex="1">
+          <mxGeometry height="50" width="480" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontSize=12;" value="← Басты бетке" vertex="1">
+          <mxGeometry height="26" width="100" x="520" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#dc2626;strokeWidth=2;fontColor=#991b1b;align=left;spacingLeft=12;spacingRight=12;fontSize=12;fontStyle=1;" value="⚠ Деректер табылмады (alt [деректер жоқ]):&#xa;Таңдалған аудан бойынша базада өлшем деректері (measurements) жоқ.&#xa;Не істеу керек: Басқа ауданды таңдаңыз (мысалы: Бостандық, Медеу) немесе алдымен осы ауданға жаңа өлшем енгізіңіз." vertex="1">
+          <mxGeometry height="95" width="420" x="190" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=13;" value="Ауданды таңдаңыз *" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff5f5;strokeColor=#dc2626;strokeWidth=2;align=left;spacingLeft=10;fontSize=13;" value="Түрксіб ауданы (өлшемдер жоқ) ▼" vertex="1">
+          <mxGeometry height="36" width="420" x="190" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=13;" value="Болжам күні мен уақыты *" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff5f5;strokeColor=#dc2626;strokeWidth=2;align=left;spacingLeft=10;fontColor=#94a3b8;fontSize=13;" value="Күн таңдалмаған..." vertex="1">
+          <mxGeometry height="36" width="420" x="190" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontColor=#dc2626;fontSize=11;fontStyle=1;" value="Қате: Болжам уақыты бос болмауы керек. Күнтізбеден болашақ күнді таңдаңыз (мысалы: 2026-11-21 08:00)." vertex="1">
+          <mxGeometry height="30" width="420" x="190" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2563eb;fontColor=#ffffff;fontStyle=1;fontSize=14;strokeColor=none;" value="Қайта сұрау" vertex="1">
+          <mxGeometry height="42" width="200" x="190" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;fontColor=#1e293b;fontStyle=1;fontSize=13;strokeColor=#cbd5e1;" value="Басқа аудан таңдау" vertex="1">
+          <mxGeometry height="42" width="200" x="410" y="445" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="04-form" id="form-forecast-04">
+    <mxGraphModel dx="1414" dy="784" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="520" width="480" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=15;align=left;spacingLeft=20;" value="Ауа сапасына болжам сұрау" vertex="1">
+          <mxGeometry height="50" width="480" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontSize=12;" value="← Басты бетке" vertex="1">
+          <mxGeometry height="26" width="100" x="520" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=2;fontSize=12;fontColor=#dc2626;" value="* Міндетті өрістер толтырылуы тиіс" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=13;" value="Ауданды таңдаңыз *" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;strokeWidth=1;align=left;spacingLeft=10;fontSize=13;" value="Бостандық ауданы ▼" vertex="1">
+          <mxGeometry height="36" width="420" x="190" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=13;" value="Болжам күні мен уақыты *" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;strokeWidth=1;align=left;spacingLeft=10;fontSize=13;" value="02.12.2026 12:00" vertex="1">
+          <mxGeometry height="36" width="420" x="190" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=13;" value="ML моделі *" vertex="1">
+          <mxGeometry height="22" width="350" x="190" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;strokeWidth=1;align=left;spacingLeft=10;fontSize=13;" value="Random Forest Regressor (v1.2) ▼" vertex="1">
+          <mxGeometry height="36" width="420" x="190" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2563eb;fontColor=#ffffff;fontStyle=1;fontSize=14;strokeColor=none;" value="Болжамды есептеу" vertex="1">
+          <mxGeometry height="42" width="200" x="190" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;fontColor=#334155;fontStyle=1;fontSize=14;strokeColor=#cbd5e1;" value="Болдырмау" vertex="1">
+          <mxGeometry height="42" width="200" x="410" y="415" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
